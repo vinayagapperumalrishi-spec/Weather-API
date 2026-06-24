@@ -1,16 +1,65 @@
-# React + Vite
+# Weather Report Application
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Project Description
 
-Currently, two official plugins are available:
+The Weather Report Application is a React-based web application that allows users to search for real-time weather information for any city. The application fetches weather data from a Weather API and displays details such as temperature, weather conditions, humidity, and wind speed.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
 
-## React Compiler
+* Search weather by city name
+* Real-time weather data
+* Responsive design
+* API integration using Axios
+* Error handling for invalid city names
+* Clean and user-friendly interface
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Technologies Used
 
-## Expanding the ESLint configuration
+### Frontend
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+* React.js
+* Axios
+* CSS / Tailwind CSS
+
+### API
+
+* OpenWeatherMap API
+
+## How It Works
+
+1. User enters a city name.
+2. Clicks the Search button.
+3. Axios sends a GET request to the Weather API.
+4. Weather data is fetched and displayed on the screen.
+5. If the city is invalid, an error message is shown.
+
+## Installation
+
+```bash
+npm install
+npm install axios
+npm start
+```
+
+## Weather Information Displayed
+
+* City Name
+* Temperature
+* Weather Condition
+* Humidity
+* Wind Speed
+
+## Learning Outcomes
+
+* React Components
+* React Hooks (useState)
+* API Integration
+* Axios Requests
+* Error Handling
+* Responsive Web Design
+
+## Author
+
+Vinayagapperumal
+
+Built using React, Axios, and OpenWeatherMap API.
